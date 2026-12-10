@@ -1,0 +1,13 @@
+.agents/
+.aws/
+.codes/
+data/
+ros_ws/__pycache__/
+ros_ws/.cache/
+ros_ws/.local/
+ros_ws/.ros/
+ros_ws/.rum/
+ros_ws/.rviz2/
+.99-realsense-libusb.rules
+.realsense-config.json
+.viminfo
